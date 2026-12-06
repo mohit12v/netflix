@@ -22,10 +22,12 @@ Frequently Asked Questions section
 Footer with useful links
 Font Awesome icons
 Responsive layout design (basic styling)
+
 🛠️ Technologies Used
 HTML5
 CSS3
 Font Awesome Icons
+
 📁 Project Structure
 text
 Netflix-Clone/
@@ -43,12 +45,14 @@ Netflix-Clone/
     ├── h-4.webp
     └── m-2.avif
 
+
 💻 How to Run the Project
 Download or clone this repository.
 Open the project folder in VS Code.
 Make sure all images are inside the asset folder.
 Open index.html in your browser.
 You can also use the Live Server extension in VS Code.
+
 🎨 Design
 Background Color: Black
 Text Color: White
@@ -56,6 +60,7 @@ Theme: Netflix Dark Theme
 Buttons: Red
 Movie Cards: Image-based layout
 FAQ Section: Dark Gray
+
 📌 Project Sections
 Header & Navigation
 Hero Section
@@ -63,6 +68,7 @@ Trending Now
 More Reasons to Join
 Frequently Asked Questions
 Footer Section
+
 👨‍💻 Author
 
 Created as a frontend development practice project using HTML and CSS.
