@@ -1,8 +1,5 @@
-
-Live Host : 
-
-Live video : 
-
+Live Host :
+Live video :
 
 🎬 Netflix Clone
 
@@ -33,7 +30,6 @@ text
 Netflix-Clone/
 │
 ├── index.html
-│
 ├── style.css
 │
 └── asset/
