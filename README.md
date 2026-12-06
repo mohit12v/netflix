@@ -1,35 +1,36 @@
-Live Host :
-Live video :
+# NETFLIX WEBSITE CLONE
 
-🎬 Netflix Clone
+## 📌 Project Overview
 
-A Netflix-inspired landing page created using HTML and CSS. This project recreates the look and feel of the Netflix India homepage with a dark theme, movie cards, FAQ section, and footer.
+This project is a Netflix Website Clone created using HTML and CSS. It is designed to look similar to the Netflix homepage with a modern and attractive user interface.
 
-🚀 Features
-Netflix-style homepage design
-Navigation bar with Netflix logo
-Language dropdown (English and Hindi)
-Sign In button
-Hero section with background image
-Email input and Get Started button
-Trending Now movie section
-Movie cards with hover animation
-More Reasons to Join section
-Frequently Asked Questions section
-Footer with useful links
-Font Awesome icons
-Responsive layout design (basic styling)
+## 🚀 Technologies Used
 
-🛠️ Technologies Used
-HTML5
-CSS3
-Font Awesome Icons
+- HTML5
+- CSS3
+- Font Awesome Icons
 
-📁 Project Structure
-text
-Netflix-Clone/
+## ✨ Features
+
+- Netflix Logo and Navigation Bar
+- Language Selection Dropdown
+- Sign In Button
+- Hero Section with Background Image
+- Unlimited Movies and TV Shows Section
+- Trending Now Movie Cards
+- Hover Effects on Movie Cards
+- More Reasons to Join Section
+- Frequently Asked Questions (FAQ)
+- Footer with Useful Links
+- Font Awesome Icons
+
+## 📂 Project Structure
+
+```text
+NETFLIX/
 │
 ├── index.html
+│
 ├── style.css
 │
 └── asset/
@@ -40,37 +41,73 @@ Netflix-Clone/
     ├── h-3.avif
     ├── h-4.webp
     └── m-2.avif
+```
 
+## 🎨 Project Sections
 
-💻 How to Run the Project
-Download or clone this repository.
-Open the project folder in VS Code.
-Make sure all images are inside the asset folder.
-Open index.html in your browser.
-You can also use the Live Server extension in VS Code.
+### 1. Header Section
+- Netflix Logo
+- Language Dropdown
+- Sign In Button
 
-🎨 Design
-Background Color: Black
-Text Color: White
-Theme: Netflix Dark Theme
-Buttons: Red
-Movie Cards: Image-based layout
-FAQ Section: Dark Gray
+### 2. Hero Section
+- Background Image
+- Unlimited Movies and Shows Heading
+- Email Address Section
+- Get Started Button
 
-📌 Project Sections
-Header & Navigation
-Hero Section
-Trending Now
-More Reasons to Join
-Frequently Asked Questions
-Footer Section
+### 3. Trending Now
+- Movie Posters
+- Movie Ranking Numbers
+- Hover Animation Effects
 
-👨‍💻 Author
+### 4. More Reasons to Join
+- Enjoy on Your TV
+- Download Your Shows
+- Watch Everywhere
+- Create Profiles for Kids
 
-Created as a frontend development practice project using HTML and CSS.
+### 5. Frequently Asked Questions
+- What is Netflix?
+- How Much Does Netflix Cost?
+- Where Can I Watch?
+- How Do I Cancel?
+- What Can I Watch on Netflix?
+- Is Netflix Good for Kids?
 
-⭐ Acknowledgement
+### 6. Footer Section
+- FAQ
+- Help Centre
+- Account
+- Investor Relations
+- Privacy
+- Contact Us
+- Language Selection
 
-Inspired by the official Netflix website.
+## 🛠️ How to Run the Project
 
-Note: This is a frontend practice project and is not affiliated with Netflix.
+1. Download or Clone the Repository.
+2. Open the Project Folder in VS Code.
+3. Open the `index.html` file.
+4. Run it using Live Server.
+
+## 📚 Learning Outcomes
+
+- Understanding HTML Structure
+- Working with CSS Properties
+- Using Flexbox
+- Working with CSS Position
+- Creating Hover Effects
+- Using CSS Transitions and Transform
+- Working with Background Images
+- Using Font Awesome Icons
+
+## 👨‍💻 Author
+
+Created as a Frontend Development Practice Project.
+
+**Technologies:** HTML5 | CSS3 | Font Awesome
+
+---
+
+⭐ If you like this project, don't forget to give it a star!
