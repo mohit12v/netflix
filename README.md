@@ -1,3 +1,9 @@
+
+Live Host : netflix-mohit12v.vercel.app
+
+Live Video :
+
+
 # NETFLIX WEBSITE CLONE
 
 ## 📌 Project Overview
