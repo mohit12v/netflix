@@ -3,16 +3,18 @@
   padding: 0;
   box-sizing: border-box;
   font-family: sans-serif;
-
 }
 body {
   background-color: black;
   color: white;
   width: 100%;
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 .netflix {
-  padding-left: 500px;
+  /* padding-left: 500px; */
+  position: relative;
+  left: 250px;
 }
 .netflix img {
   height: 40px;
@@ -81,7 +83,7 @@ nav > li {
   background-image: url(./asset/full.jpg);
   background-repeat: no-repeat;
   height: 90vh;
-  width: 100vw;
+  width: auto;
   background-size: cover;
   background-position: right center;
 }
@@ -280,7 +282,7 @@ nav > li {
   padding-top: 40px;
   color: #b130b8;
 }
-.display-4{
+.display-4 {
   font-size: 100px;
   padding-left: 200px;
   padding-top: 50px;
@@ -423,13 +425,9 @@ nav > li {
   background-color: #636060;
 }
 .plus {
-  /* padding-left: 800px; */
-  /* margin-top: -160px; */
-  /* display: inline; */
-  /* padding-top: -90px; */
   position: absolute;
-  /* top: -60px; */
-  left: 1300px;
+  right: 550px;
+  left: auto;
 }
 .foot {
   display: flex;
@@ -480,7 +478,6 @@ nav > li {
   color: white;
   padding: 60px;
   gap: 20px;
-  /* padding-top: 5px; */
 }
 .ul-1 > li {
   list-style: none;
@@ -511,4 +508,3 @@ nav > li {
 .box-bo-1 {
   margin-top: 50px;
 }
-
