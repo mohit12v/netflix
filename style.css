@@ -512,7 +512,7 @@ nav > li {
 }
 
 /* 1200px Media Query */
-
+/* 
 @media (max-width: 1200px) {
   .netflix {
     padding-left: 200px;
@@ -672,6 +672,7 @@ nav > li {
     font-size: 45px;
     margin-top: -400px;
     margin-left: 450px;
+    flex-wrap: wrap;
   }
 
   .movie-2 {
@@ -679,6 +680,8 @@ nav > li {
     height: auto;
     margin-top: 30px;
     margin-left: 450px;
+    flex-wrap: wrap;
+
   }
 
   .movie-3 {
@@ -686,6 +689,8 @@ nav > li {
     height: auto;
     margin-top: 30px;
     margin-left: 450px;
+    flex-wrap: wrap;
+
   }
 
   .box {
@@ -786,6 +791,7 @@ nav > li {
   .plus {
     left: auto;
     right: 150px;
+    flex-wrap: wrap;
   }
 
   .foot {
@@ -827,6 +833,149 @@ nav > li {
     margin-left: 50px;
   }
 
+} */
+
+
+/* min-width-576px */
+
+@media (min-width: 576px) {
+  .netflix {
+    padding-left: 200px;
+    
+
+  }
+
+  nav {
+    padding-top: 40px;
+    /* gap: 100px; */
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    margin-left: 0;
+    width: 130px;
+  }
+
+  .btn-1 {
+    margin-right: 0;
+  }
+
+  .language {
+    left: 0;
+  }
+
+  #hero {
+    width: 100%;
+    height: 90vh;
+  }
+
+  .movie {
+    width: 100%;
+    margin-left: 0;
+    text-align: center;
+    font-size: 45px;
+  }
+
+  .movie-2 {
+    width: 100%;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .movie-3 {
+    width: 100%;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .box {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .btn-2 {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+  }
+
+  .big-container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .movie-card {
+    width: 50%;
+  }
+
+  .movie-card img {
+    width: 80%;
+    margin-left: 10%;
+  }
+
+  .container-1 {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .box-2,
+  .box-3,
+  .box-4,
+  .box-5 {
+    width: 45%;
+  }
+
+  .display,
+  .display-1,
+  .display-2,
+  .display-3,
+  .display-4,
+  .display-5 {
+    padding-left: 100px;
+  }
+
+  .box-11,
+  .box-12,
+  .box-13,
+  .box-14,
+  .box-15,
+  .box-16 {
+    width: 90%;
+  }
+
+  .plus {
+    left: auto;
+    right: 30px;
+  }
+
+  .foot {
+    justify-content: center;
+  }
+
+  .bo-1 {
+    width: 60%;
+    margin-left: 0;
+  }
+
+  .bt {
+    margin-left: 10px;
+  }
+
+  .niche-1,
+  .niche-3 {
+    margin-left: 50px;
+  }
+
+  .up {
+    gap: 20px;
+    font-size: 15px;
+  }
+
+  .up > .ul-1 > li > a {
+    padding: 10px;
+  }
+
+  .btn-8 {
+    margin-left: 50px;
+  }
 }
-
-
