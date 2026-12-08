@@ -1,5 +1,5 @@
 
-Live Host : netflix-gilt-pi.vercel.app
+Live Host : netflix-xi-kohl.vercel.app
 
 Live Video : https://drive.google.com/file/d/18pO0B7B1Hr_JiEl4XSpfqkcnAVa4RAa_/view?usp=drive_link
 
