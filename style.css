@@ -7,7 +7,7 @@
 body {
   background-color: black;
   color: white;
-  width: 80%;
+  width: 100%;
   scroll-behavior: smooth;
   overflow-x: hidden;
   border: 2px solid white;
@@ -176,6 +176,7 @@ nav > li {
   counter-reset: movie-rank;
   display: flex;
   margin-top: 20px;
+  margin-left: 150px;
 }
 .movie-card {
   height: 300px;
@@ -192,7 +193,7 @@ nav > li {
 }
 .movie-card img {
   height: 300px;
-  width: 230px;
+  width: 250px;
   border: 2px solid red;
   justify-content: center;
   align-items: center;
@@ -433,12 +434,13 @@ nav > li {
 }
 .plus {
   position: absolute;
-  right: 380px;
+  right: 580px;
   left: auto;
 }
 .foot {
   display: flex;
-  margin-left: -370px;
+  /* margin-left: -200px; */
+  position: relative;
 }
 .bo-1 {
   height: 70px;
@@ -481,6 +483,7 @@ nav > li {
   color: white;
   font-size: 20px;
   padding: 20px;
+  margin-left: -40px;
 }
 .up > .ul-1 > li > a {
   color: white;
